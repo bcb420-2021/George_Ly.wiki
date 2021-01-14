@@ -1,0 +1,11 @@
+Hello! This is a BCB420 Student Wiki Page.
+
+===About Me===
+I'm George and I'm a Bioinformatics Specialist and Computer Science Major.
+
+Email: George.ly@mail.utoronto.ca
+
+===Journal===
+Week 1:(TODO)
+
+===Insights===
