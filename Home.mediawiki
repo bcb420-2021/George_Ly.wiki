@@ -6,7 +6,7 @@ I'm George and I'm a Bioinformatics Specialist and Computer Science Major.
 Email: George.ly@mail.utoronto.ca
 
 ===Journal===
-Week 1:(TODO)
+Setting up Docker: https://github.com/bcb420-2021/George_Ly/wiki/BCB420-Journal:-Setting-up-Docker
 
 ===Insights===
 https://github.com/bcb420-2021/George_Ly/wiki/Insights
