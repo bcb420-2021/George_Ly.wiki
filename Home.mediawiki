@@ -10,4 +10,5 @@ Week 1:(TODO)
 
 ===Insights===
 
-{{CC-BY}}
+
+{CC-BY}
