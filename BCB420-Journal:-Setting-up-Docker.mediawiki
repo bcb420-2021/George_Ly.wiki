@@ -29,6 +29,10 @@ This will download the image from the docker image repository if not already dow
 * When creating a docker container from the image, all of the R packages were already set-up in the instance 
 * Notebooks will not be saved on the instance without linking the directories
 
+[[Category:BCH420-2021_Journal]]
+
+{CC-BY}
+
 
 
 
