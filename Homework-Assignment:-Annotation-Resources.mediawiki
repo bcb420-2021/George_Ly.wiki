@@ -1,0 +1,28 @@
+==GENCODE==
+
+Estimated Time: 20 Minutes
+
+Actual Time: 30 Minutes
+
+===Objective:===
+
+Find and research a human gene annotation resource.
+
+===Procedure===
+
+Used google and NCBI to search for a gene annotation and details about GENCODE.
+
+===Results===
+
+*GENCODE is a database which contains annotations protein-coding genes, pseudogenes, lncRNAs, & sncRNAs [1]
+*GENCODE was published in 2018, in the journal Nucleic Acids Research
+*GENCODE is currently being updated regularly
+*The gtf or gff3 file can be found here: https://www.gencodegenes.org/human/release_32.html
+*GENCODE uses ENSEMBL gene ids
+
+===Conclusions===
+GENCODE is a database which contains gene annotations for multiple gene types for both humans and mice.
+
+===References===
+[1] Frankish et Al, GENCODE reference annotation for the human and mouse genomes, Nucleic Acids Research, Volume 47, Issue D1, 08 January 2019, Pages D766–D773, https://doi.org/10.1093/nar/gky955
+
