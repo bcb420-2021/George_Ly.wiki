@@ -1,0 +1,31 @@
+==Assignment 2==
+
+'''Objective:'''
+
+Analyze the previously normalized gene data for differential genes and gene enrichment analysis.
+
+'''Estimated Duration: 5 hours'''
+
+'''Actual Duration: 7 hours'''
+
+===Procedure===
+
+*Normalize gene data from assignment 1 using edgeR
+*Decide on a DEG analysis method via the normalized data (particularly the MDS Plot)
+*Create a model using model.matrix based on the DEG Analysis method
+*Calculate p-values based on the decided method
+*Correct p-values based Bonferroni or FDR using edgeR
+*Create a Volcano Plot and colour DEG and non DEGS differently using graphics R package
+*Create a heatmap and cluster the factors
+*Collect DEGs and run enrichment analysis (using G:profiler in this case)
+*Run enrichment analysis this time separating up and down regulated genes.
+*Analyze and compare data to the paper data source
+
+===Results===
+*Similar to the paper, it was found severe asthma samples contained increased risk factors for Covid-19 including GlucoCorticoid receptor upregulation
+*In addition it was found cilium genes were downregulated in severe asthma cases.
+
+===Conclusion===
+The analysis yielded similar results to the paper, showing severe asthma patients had an upregulation for increased Covid-19 risk factors. In addition it was found severe asthma patients showed a downregulation in genes which may be essential in fighting against respiratory based diseases.
+
+[[Category:BCH420-2021_Journal]]
