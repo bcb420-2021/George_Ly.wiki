@@ -1,5 +1,8 @@
 ==Assignment 2==
 
+HTML Link: https://github.com/bcb420-2021/George_Ly/blob/main/BCB420Assignment2.html
+RMD Link: https://github.com/bcb420-2021/George_Ly/blob/main/BCB420Assignment2.Rmd (NEEDS FIGURES FOLDER TO COMPILE)
+
 '''Objective:'''
 
 Analyze the previously normalized gene data for differential genes and gene enrichment analysis.
