@@ -1,0 +1,41 @@
+==GSEA==
+
+Estimated Duration: 1 hour
+
+Actual Duration: 2 hours
+
+===Objective===
+
+Analyze a ranked gene list using GSEA Java GUI.
+
+===Procedure===
+
+*Register an account to GSEA/ or Login if you have one
+*Download the appropriate GSEA GUI from here: https://www.gsea-msigdb.org/gsea/downloads.jsp
+*Download or produce a ranked gene list for the comparison you are making (Provided in this case)
+*Download a Gene Set Database based on the gene list you are using, in this case from the Bader Lab using a script in lecture
+*Run GSEA PreRanked Analysis with 15 min geneset, 200 max geneset
+
+===Results===
+
+1. The parameters of min and max genesets are chosen in order to focus the search more. By having a max geneset size genesets that are too general are not chosen for this analysis. My having a mini geneset size, genesets that are too specific are not included.
+
+2. a) For the Mysenchal dataset, the top geneset returned was HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION.
+
+    i) p-value of 0 (Probably too small to register), ES of 0.86, NES of 2.62, FDR or 0 (Probably also too small)
+    ii) 82 genes in the leading edge
+    iii) FBN1 is the top gene in the dataset
+
+b) For the immuno dataset,  the top geneset returned was HALLMARK_INTERFERON_ALPHA_RESPONSE.
+
+   i) p-value of 0 (Probably too small to register), ES of -0.86, NES of -2.91, FDR or 0 (Probably also too small)
+   ii) 57 genes in the leading edge
+   iii) SAMD9 is the top gene in the dataset
+
+===Conclusion===
+
+*GSEA analysis can be done easily within a Java GUI
+*Ranked gene analysis yields significantly different format of results then when compared with Thresholded Analysis
+
+[[Category:BCB420_2021]]
+
