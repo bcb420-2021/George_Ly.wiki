@@ -2,6 +2,39 @@ This page will contain my insights that I have gained throughout the course.
 
 ==Week 1==
 
+Docker is rather hard to set-up but useful for creating an environment where your set-up is fixed package wise
+
+==Week 2==
+
+R's data-structures have smaller differences between them when compared to data-structures in other languages
+
+==Week 3== 
+
+Gene expression is readily available in more places than I believed (GEO in particular new to me)
+
+==Week 4==
+
+Having only previously used TPM and FPKM there are a lot more ways to normalize data than I thought
+
+==Week 5==
+
+Id-mapping is a lot more complicated than it seems in principle, e.g. how to deal with data unmappable
+
+==Week 6==
+
+Reading week
+
+==Week 7==
+
+There are many ways to display DEG data rather than just a list or heatmap as I previously thought
+
+==Week 8==
+
+G:Profiler seems a lot easier to use on website than in R
+
+==Week 10==
+
+I think I prefer thresholding analysis as easier to understand, but harder to explain statistical significance
 
 [[Category:Insights!]]
 
