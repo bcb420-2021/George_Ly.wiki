@@ -1,0 +1,37 @@
+==Assignment 3==
+
+HTML Link: TBD
+RMD Link: TBD (NEEDS FIGURES AND DATA FOLDER TO COMPILE)
+
+'''Objective:'''
+
+Analyze the previously normalized gene data for differential genes and gene enrichment analysis.
+
+'''Estimated Duration: 10 hours'''
+
+'''Actual Duration: 9 hours'''
+
+===Procedure===
+
+*Summarize and Explain Data from Assignment 1 and 2
+*Create a ranked gene list, this is done in this case by multiplying the negative log of the p-value by the sign of the log fold change of each gene
+*Perform a GSEA Analysis using a restricted gene set size in order to filter out large general sets (Done using Java GSEA Program, 200 max gene set size)
+*Interpret data by opening the html files and spreadsheet files
+*Create a Network Map using the Enrichment Map App in Cytoscape (Download Cytoscape and install Enrichment Map via App Manager)
+*Import Results from GSEA Folder created (TSV files for Pos & Neg Results, should auto find rest by selecting folder)
+*Annotate map using the annotate tab
+*Create Publication Ready figure by adding the legend and figure #
+*Interpret Results by comparing to the original paper and by looking for information on other hits found
+*Perform dark matter analysis by creating two other gene sets, expression significant genes which are not found in any pathway & expression significant genes not found to be enriched in any pathway
+
+===Results===
+*Once again Cilium genes were found to be significant, however a large number of pathways were found in the GSEA Analysis which were not found to be in the g:Profiler analysis. 
+*Of note these were peroxisome, kidney, & nucleotide-sugar. 
+*The former two pathways had evidence linking them to severe asthma symptoms and worsening Covid-19 symptoms. 
+*The dark matter analysis did not yield any significant results as far as I can see.
+
+===Conclusion===
+*The GSEA Analysis yielded many more results when compared to the g:profiler analysis, many of these being backed up by supporting evidence found in the literature. 
+*The dark matter analysis did not yield many significant results, this is most likely due to the stringent cutoffs placed on the GSEA Analysis which caused the dark matter genesets to still be quite large.
+
+[[Category:BCH420-2021_Journal]]
