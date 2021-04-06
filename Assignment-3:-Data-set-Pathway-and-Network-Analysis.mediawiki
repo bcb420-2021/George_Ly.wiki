@@ -1,6 +1,7 @@
 ==Assignment 3==
 
 HTML Link: https://github.com/bcb420-2021/George_Ly/blob/main/BCB420Assignment3.html
+
 RMD Link: https://github.com/bcb420-2021/George_Ly/blob/main/BCB420Assignment3.Rmd (NEEDS FIGURES AND DATA FOLDER TO COMPILE)
 
 '''Objective:'''
