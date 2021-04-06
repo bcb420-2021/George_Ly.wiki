@@ -1,6 +1,5 @@
 Hello! This is a BCB420 Student Wiki Page.
 
-Assignment 1 Link: https://github.com/bcb420-2021/George_Ly/blob/main/BCB420Assignment1.html
 
 ===About Me===
 I'm George and I'm a Bioinformatics Specialist and Computer Science Major.
